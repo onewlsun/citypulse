@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "CityPulse",
+    "slug": "citypulse",
+    "scheme": "citypulse",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0E17"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
